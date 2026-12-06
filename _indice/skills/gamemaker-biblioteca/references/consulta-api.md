@@ -121,3 +121,14 @@ al validador y a Feather.
 Sus patrones de arquitectura sirven. Sus enlaces históricos al canal `monthly` requieren
 comprobación: usa el manual oficial de la rama del proyecto, con espejo compatible o web.
 Cualquier función que cite se verifica con el índice compatible o la fuente oficial aplicable.
+
+## Proyectos en lenguajes que no son GML (JS, TypeScript, C#)
+
+El índice de símbolos y el manual espejo de la biblioteca acreditan **GML** exclusivamente. Si un
+proyecto usa JavaScript (Q2 2026), TypeScript (Q3) o C# (Q4) según el roadmap
+(`02 · 10` y `02 · 11`), el contrato «verifica cada símbolo» **no aplica** a las APIs de esos
+lenguajes: verifica contra la documentación del tooling propio y márcalo ⚠️ no verificado en el
+índice. Herramientas comunitarias conocidas (no oficiales, verificar sus docs):
+`@odemian/gamemaker-typescript` (npm; requiere GameMaker 2024.14.4 o posterior) y
+`Rhemery/Typescript-to-GML` (beta). El código GML del mismo proyecto sigue verificándose con
+`buscar.py` como siempre; no se mezclan criterios entre lenguajes.
