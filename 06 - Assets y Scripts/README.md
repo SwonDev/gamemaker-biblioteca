@@ -707,6 +707,8 @@ Mismos pasos, con los **doce** scripts juntos en un proyecto nuevo (hueco A11/B4
 | Proyecto de prueba creado en `~/gm_prueba_scripts` | `bash _indice/validar-compilacion.sh` (lista de scripts ampliada con `scr_ui_confirmar`) | ✅ Creado y borrado al terminar |
 | Los 12 scripts importados como recursos | mismo script, un `RESOURCE CREATE TYPE=script` por archivo | ✅ 12/12 creados |
 | Compilación con `gm-cli compile` contra `GMS2@2026.0.0.23` | `bash _indice/validar-compilacion.sh` | ✅ "Los 12 scripts reutilizables compilan sin errores" |
+| Los 13 scripts importados como recursos | mismo script, un `RESOURCE CREATE TYPE=script` por archivo | ✅ 13/13 creados |
+| Compilación con `gm-cli compile` contra `GMS2@2026.0.0.23` | `bash _indice/validar-compilacion.sh` (puertas 06-12-2026) | ✅ "Los 13 scripts reutilizables compilan sin errores" |
 | Todos los bloques ```gml de los documentos que citan estos scripts (04 · 00, 04 · 41, 04 · 57, 13 · 05) | `python3 _indice/validar-compilacion-docs.py` | ✅ 3364/3364 bloques compilan |
 | Enlaces internos nuevos (README, 04 · 57, 13 · 05, 04 · 00, 04 · 41) | `python3 _indice/verificar-enlaces.py` | ✅ 0 rutas rotas · 0 anclas rotas |
 

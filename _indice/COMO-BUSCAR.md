@@ -156,7 +156,7 @@ usan Claude Code y Codex desde otros proyectos.
 0. RUTA.md  ← ⭐ la progresión completa de cero a profesional (6 niveles con prueba)
 1. GUIA.md, «Rutas de aprendizaje»  ← entrada según de dónde vengas
 2. 10 - Cursos en español/05 - Ruta de aprendizaje en español.md  ← si quieres solo español
-3. 03 - Cursos (YouTube)/_INDICE-CURSOS.md  ← 44 capítulos transcritos
+3. 03 - Cursos (YouTube)/_INDICE-CURSOS.md  ← 48 capítulos transcritos
 ```
 
 ---
