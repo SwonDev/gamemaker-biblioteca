@@ -1,7 +1,7 @@
 # 45 · DragoniteSpam — Introducción a las matrices (arrays)
 
 > **Serie:** vídeo suelto del canal · **fuera** de la playlist *Getting Started*
-> **Siguiente en el canal:** *Structs in GameMaker* (aún sin documentar en la biblioteca)
+> **Siguiente en el canal:** *Structs in GameMaker* — documentado en el capítulo 46 de esta biblioteca
 
 | | |
 |---|---|
@@ -340,7 +340,7 @@ el «push» con índice.
 > matriz, así que el autor no las considera interesante la mayoría de las veces.
 
 El vídeo termina anunciando el siguiente tema del canal: **structs** en GameMaker
-(<https://youtu.be/FUSrE2GPMbs>), aún sin documentar aquí.
+(<https://youtu.be/FUSrE2GPMbs>), documentado en el capítulo 46 de esta biblioteca.
 
 ---
 

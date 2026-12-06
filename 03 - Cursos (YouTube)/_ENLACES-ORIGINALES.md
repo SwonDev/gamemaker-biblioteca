@@ -133,8 +133,10 @@ cualquier orden**, según la duda que tengas.
 |---|---|---|---|---|---|
 | **39** | [Tu primer plataformas en 15 minutos](./39%20-%20GameMaker%20Oficial%20-%20Tu%20Primer%20Plataformas%20en%2015%20Minutos.md) | GameMaker (oficial) · Gelex | 14:38 | 12-09-2024 | <https://www.youtube.com/watch?v=a9f4QdHGM4k> |
 | **40** | [GameMaker LTS 2026: novedades e instalación](./40%20-%20GameMaker%20LTS%202026%20-%20Novedades%20e%20Instalaci%C3%B3n.md) | DragoniteSpam | 16:33 | 21-05-2026 | <https://www.youtube.com/watch?v=HWbph_xyP2g> |
+| **47** | [Generación procedural de niveles](./47%20-%20GameMaker%20Oficial%20-%20Generaci%C3%B3n%20procedural%20de%20niveles.md) | GameMaker (oficial) | 30:23 | 29-07-2026 | <https://www.youtube.com/watch?v=gUlcha0e7Hg> |
+| **48** | [UI compleja y Flexpanels (guía de estudio)](./48%20-%20GameMaker%20Oficial%20-%20UI%20compleja%20y%20Flexpanels.md) | GameMaker (oficial) | 1:57:35 | 24-07-2026 | <https://www.youtube.com/watch?v=FDf10DpBgdU> |
 
-**Total del bloque:** ~31 min de vídeo.
+**Total del bloque:** ~2 h 59 min de vídeo.
 
 ---
 
@@ -169,11 +171,12 @@ de datos que los bloques anteriores usan sin nombrar.
 | # | Capítulo (archivo) | Canal | Duración | Fecha | Enlace |
 |---|---|---|---|---|---|
 | **45** | [Introducción a las matrices (arrays)](./45%20-%20DragoniteSpam%20-%20Introducci%C3%B3n%20a%20las%20Matrices.md) | DragoniteSpam | 24:37 | 05-12-2026 | <https://www.youtube.com/watch?v=proSkMQyEys> |
+| **46** | [Structs en GameMaker](./46%20-%20DragoniteSpam%20-%20Structs%20en%20GameMaker.md) | DragoniteSpam | 26:37 | 27-10-2026 | <https://www.youtube.com/watch?v=FUSrE2GPMbs> |
 
-**Total del bloque:** ~25 min de vídeo.
+**Total del bloque:** ~52 min de vídeo.
 
-> El siguiente vídeo del canal en esta línea es *Structs in GameMaker*
-> (<https://youtu.be/FUSrE2GPMbs>); **aún no está documentado** en la biblioteca.
+> *Structs in GameMaker* **está documentado** en el capítulo 46; el canal sigue publicando
+> vídeos sueltos fuera de playlist que este bloque recogerá cuando se documenten.
 
 ---
 
@@ -183,10 +186,10 @@ de datos que los bloques anteriores usan sin nombrar.
 |---|---|---|
 | Curso principal (Sky LaRell Anderson) | 12 | ~6 h 8 min |
 | Getting Started (DragoniteSpam) | 26 | ~7 h 40 min |
-| Oficial y contexto | 2 | ~31 min |
+| Oficial y contexto | 4 | ~2 h 59 min |
 | Cámaras y resolución (PixelatedPope) | 4 | ~1 h 20 min |
-| Estructuras de datos (DragoniteSpam, sueltos) | 1 | ~25 min |
-| **TOTAL** | **45** | **~16 h 4 min** |
+| Estructuras de datos (DragoniteSpam, sueltos) | 2 | ~52 min |
+| **TOTAL** | **48** | **~18 h 59 min** |
 
 ---
 
@@ -291,7 +294,7 @@ Todos los enlaces de este archivo se han comprobado con:
 yt-dlp --simulate --print "%(id)s|%(title)s|%(duration)s|%(upload_date)s|%(channel)s" <URL>
 ```
 
-- ✅ **44 vídeos** de capítulos: todos resuelven y sus metadatos coinciden con lo
+- ✅ **48 vídeos** de capítulos: todos resuelven y sus metadatos coinciden con lo
   documentado.
 - ✅ **2 playlists** de series documentadas: contienen exactamente 12 y 26 vídeos, en el
   mismo orden que los capítulos.

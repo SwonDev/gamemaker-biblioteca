@@ -64,7 +64,7 @@
   },
   "ficheros_indice": {
     "_indice/simbolos.json": "3486 símbolos de GML cruzados con manual, documentación y código real",
-    "_indice/documentos.json": "los 272 documentos con su título",
+    "_indice/documentos.json": "los 280 documentos con su título",
     "08 - Referencia GML completa/_API del runtime/gml-api.json": "la API completa del runtime, machine-readable",
     "11 - Código descargado/_RUTAS.json": "nombre de repositorio → ruta"
   },
@@ -213,11 +213,15 @@
           "titulo": "Futuro de GameMaker: roadmap 2026–2028"
         },
         {
+          "ruta": "02 - Novedades 2026/11 - Beta 2026.100 R6-R12 y GMRT 0.22.md",
+          "titulo": "11 · Beta 2026.100 (R6–R12) y GMRT 0.22 — estado a diciembre de 2026"
+        },
+        {
           "ruta": "02 - Novedades 2026/_INDICE-NOVEDADES.md",
           "titulo": "Índice — Novedades de GameMaker 2026"
         }
       ],
-      "n_documentos": 11
+      "n_documentos": 12
     },
     {
       "titulo": "Cursos de YouTube transcritos (origen en inglés)",
@@ -411,6 +415,18 @@
           "titulo": "45 · DragoniteSpam — Introducción a las matrices (arrays)"
         },
         {
+          "ruta": "03 - Cursos (YouTube)/46 - DragoniteSpam - Structs en GameMaker.md",
+          "titulo": "46 · DragoniteSpam — Structs en GameMaker"
+        },
+        {
+          "ruta": "03 - Cursos (YouTube)/47 - GameMaker Oficial - Generación procedural de niveles.md",
+          "titulo": "47 · GameMaker oficial — Generación procedural de niveles"
+        },
+        {
+          "ruta": "03 - Cursos (YouTube)/48 - GameMaker Oficial - UI compleja y Flexpanels.md",
+          "titulo": "48 · GameMaker oficial — «Making Complex UI in GameMaker» (guía de estudio)"
+        },
+        {
           "ruta": "03 - Cursos (YouTube)/_DESCUBIERTAS.md",
           "titulo": "Descubiertas — más cursos, canales y series de GameMaker"
         },
@@ -423,7 +439,7 @@
           "titulo": "Índice de cursos de GameMaker (YouTube)"
         }
       ],
-      "n_documentos": 48
+      "n_documentos": 51
     },
     {
       "titulo": "Recetas por género",
@@ -695,11 +711,27 @@
           "titulo": "59 · Puertas, llaves y placas de presión — el puzle de sala"
         },
         {
+          "ruta": "04 - Recetas por género/60 - MMORPG.md",
+          "titulo": "60 · MMORPG — mundo persistente, zonas y servidor autoritativo"
+        },
+        {
+          "ruta": "04 - Recetas por género/61 - RTS dedicado y grand strategy.md",
+          "titulo": "61 · RTS dedicado y grand strategy"
+        },
+        {
+          "ruta": "04 - Recetas por género/62 - MOBA y battle royale.md",
+          "titulo": "62 · MOBA y battle royale"
+        },
+        {
+          "ruta": "04 - Recetas por género/63 - Extraction shooter e immersive sim.md",
+          "titulo": "63 · Extraction shooter e immersive sim"
+        },
+        {
           "ruta": "04 - Recetas por género/_INDICE-RECETAS.md",
           "titulo": "Recetas por género — GameMaker LTS 2026.0 (IDE 16 / Runtime 23)"
         }
       ],
-      "n_documentos": 61
+      "n_documentos": 65
     },
     {
       "titulo": "Referencia rápida",
@@ -1571,7 +1603,7 @@
       ]
     }
   },
-  "total_documentos": 272,
+  "total_documentos": 280,
   "mantenimiento": {
     "comando": "python3 _indice/actualizar.py",
     "que_se_deduce_del_disco": [
