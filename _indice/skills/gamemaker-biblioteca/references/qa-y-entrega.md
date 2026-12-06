@@ -43,6 +43,9 @@ un juicio de fidelidad y una hipótesis de experiencia tienen evidencias distint
   la partida no empieza. Un temporizador largo no sustituye el avance observado.
 - **Un p99 favorable no acredita el 1 % bajo.** Reporta p99,9, 1 % low, histograma, unidades y
   ventana; no sumes percentiles de sistemas distintos.
+- **Instrumento para medir**: el Profiler de GameMaker, el Debug Overlay y RenderDoc están
+  documentados en `01 - Fundamentos/15 - Depuración y rendimiento.md`; úsalos para el p99 y el
+  1 % bajo que esta referencia exige, no una estimación a ojo.
 
 ## Cierre de un desarrollo
 

@@ -180,3 +180,23 @@ los errores de todo lo que venga después.
   comilla simple o la barra invertida NO valen (dejan `'Cripta` y `Con\`). Un agente lo leyó
   aquí como «imposible» y renunció al nombre del juego; la salida estaba en `12/09` Trampa 10 y
   esta línea no la mencionaba.
+
+## Operar GMRT (runtime 3D en beta)
+
+GMRT sigue en beta y el índice de la biblioteca (runtime GMS2 2026.0.0.23) **no acredita su API**:
+las funciones de física Jolt y shadowmapping no tienen autocompletado en el IDE ni ayuda de
+parámetros (`02 · 11`). Reglas para operarlo:
+
+1. **Instalación**: desde LTS 2026.1.0, GMRT es parte del diálogo de módulos de la instalación;
+   los runtimes GMRT se descargan **en segundo plano** después de la Start Page. El **Target
+   Manager** indica si un runtime aún no ha llegado: compilar un target GMRT antes de terminar la
+   descarga avisa y falla.
+2. **Verificación de símbolos**: sin índice GMRT derivado del `GmlSpec.xml`, cualquier símbolo GMRT
+   se marca ⚠️ no verificado en el índice; contrasta contra los samples oficiales
+   (<https://github.com/YoYoGames/GM3D-Samples/tree/develop>) y el manual GMRT antes de citar.
+3. **Incompatibilidades GMRT 0.22 con GMS2** (migrar bloquea): Prefabs, reproducción de vídeo
+   (todas las plataformas salvo Windows), assets SVG, `flexpanel_node_get_measure()` /
+   `flexpanel_node_set_measure()`, `vertex_buffer_exists()` / `vertex_format_exists()` y
+   `application_surface_is_draw_enabled()`.
+4. **Selección de fuente**: `GM_BIBLIOTECA_RUNTIME` elige la fuente del índice de la biblioteca;
+   un valor GMRT no tiene spec derivada → `buscar.py` no puede acreditarlo y lo declara.
