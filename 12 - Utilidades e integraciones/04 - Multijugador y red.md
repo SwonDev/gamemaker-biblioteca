@@ -15,7 +15,7 @@
 | Lo más rápido y probado, con chat y voz incluidos | **Photon** (extensión oficial) | Modelo de precios de Photon | ✅ Publicada 14-07-2026 |
 | Servidor autoritativo propio, código abierto, sin dependencia de nadie | **Colyseus** | Gratis autoalojado · Colyseus Cloud opcional | 🟡 Beta desde 06-08-2026 |
 | Un framework de la comunidad, todo en GameMaker + Node | **Warp** | Gratis (MIT) | ✅ Activo (2026-07-31) |
-| Combate competitivo con *rollback* | **GGMR** | 💸 itch.io | ⚠️ No verificado |
+| Combate competitivo con *rollback* | **GGMR** | 💸 itch.io | ⚠️ No verificado · el rollback nativo se eliminó en LTS 2026.1.0 (#15608): sistema alternativo o quedarse en 2026.0 |
 | Aprender cómo funciona por debajo | Funciones nativas `network_*` + ejemplos de gmclan | Gratis | ✅ |
 
 ---

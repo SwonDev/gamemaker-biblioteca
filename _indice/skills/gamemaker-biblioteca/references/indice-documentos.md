@@ -94,7 +94,7 @@ Qué cambió en LTS 2026 y qué rompe el código antiguo. Handles, GMRT, UI Laye
 
 ## `03 - Cursos (YouTube)` — Cursos de YouTube transcritos (origen en inglés)
 
-44 capítulos de curso transcritos, traducidos y reescritos: Sky LaRell Anderson (12), DragoniteSpam (26), PixelatedPope cámaras (4), plataformas oficial.
+48 capítulos de curso: transcritos, traducidos y reescritos al español, más una guía de estudio marcada como tal. Sky LaRell Anderson (12), DragoniteSpam (26 de playlist + matrices y structs sueltos), canal oficial GameMaker (15 min, LTS 2026, generación procedural, UI compleja) y PixelatedPope cámaras (4). El recuento lo deriva el disco, no una cifra a mano.
 
 **Usar cuando:** aprender haciendo, paso a paso · seguir un proyecto acumulativo · cámaras y resolución en profundidad
 
@@ -153,7 +153,7 @@ Qué cambió en LTS 2026 y qué rompe el código antiguo. Handles, GMRT, UI Laye
 
 ## `04 - Recetas por género` — Recetas por género
 
-46 recetas: 15 géneros destripados sistema por sistema, el plano de un juego completo (00) y 30 transversales — game feel, señales, web, menús, ritmo, servicios de plataforma, localización, Box2D, IA de movimiento y de decisión, iluminación (básica y avanzada), opciones y rebinding, música adaptativa, accesibilidad, móvil, 3D, combate cuerpo a cuerpo y a distancia, daño y efectos de estado, enemigos y director, por turnos y táctico, habilidades, traversal, pathfinding avanzado, VFX, tutorial, transiciones y pausa, audio reactivo, modding, bullet heaven/autobattler/deckbuilder y géneros sin receta propia.
+63 recetas: los géneros de la tabla (incluidos los reabiertos de la auditoría 2026-12 — MMORPG, RTS dedicado y grand strategy, MOBA y battle royale, extraction shooter e immersive sim), el plano de un juego completo (00) y los transversales — game feel, señales, web, menús, ritmo, servicios de plataforma, combate, pathfinding, VFX, audio reactivo, modding, eje Z falso, selección de nivel, metajuego y live-ops.
 
 **Usar cuando:** me piden hacer un juego de X género · qué sistemas necesito y en qué orden · game feel y juice · cómo publico mi juego en la web · una lista más larga que la pantalla · sincronizar la lógica con la música · un juego para móvil / táctil · hacer 3D o 2.5D en GameMaker · golpes con hitbox y hurtbox, combos · enemigos que deciden: árboles de comportamiento, utility, GOAP · daño por tipos, resistencias y efectos de estado · que los enemigos no ataquen todos a la vez · recarga, dispersión y disparo hitscan · pendientes, wall jump, escaleras, nadar · muchas unidades hacia un mismo destino · explosiones y efectos que no parezcan de asset gratis · tutorial y prompts de botón · menú de pausa y pantalla de carga · que el audio responda al mundo · permitir mods · sigilo, horror, granja o idle
 
@@ -240,7 +240,7 @@ Tutoriales oficiales catalogados, publicación y exportación, glosario A-Z y co
 
 ## `06 - Assets y Scripts` — Scripts GML propios listos para copiar
 
-9 scripts .gml reutilizables verificados: matemáticas, cámara, máquina de estados, tweens, guardado, pooling, A*, buffer de input, debug.
+13 scripts .gml reutilizables verificados contra el runtime; el recuento lo deriva el disco, no una cifra a mano. Matemáticas, cámara, máquina de estados, tweens, guardado, pooling, A*, buffer de input, debug y los añadidos posteriores.
 
 **Usar cuando:** necesito un sistema base ya escrito y verificado
 
@@ -362,9 +362,9 @@ Investigación verificada de qué existe en español, con veredicto honesto, rut
 - `10 - Cursos en español/_INDICE-CURSOS-ES.md` — 10 · Cursos y materiales de GameMaker en español
 
 
-## `11 - Código descargado` — 314 repositorios con código GML real
+## `11 - Código descargado` — 632 repositorios con código GML real
 
-53569 archivos .gml de librerías, extensiones oficiales, juegos completos y plantillas. Organizado en 28 temas y catalogado en español.
+Repositorios catalogados en español con su código GML real; el recuento lo deriva el _CATALOGO, no una cifra a mano. Organizado en 28 temas.
 
 **Usar cuando:** cómo resuelve esto la gente de verdad · existe ya una librería para X · ver la estructura de un juego grande
 

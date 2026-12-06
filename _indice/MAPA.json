@@ -225,7 +225,7 @@
     },
     {
       "titulo": "Cursos de YouTube transcritos (origen en inglés)",
-      "proposito": "44 capítulos de curso transcritos, traducidos y reescritos: Sky LaRell Anderson (12), DragoniteSpam (26), PixelatedPope cámaras (4), plataformas oficial.",
+      "proposito": "48 capítulos de curso: transcritos, traducidos y reescritos al español, más una guía de estudio marcada como tal. Sky LaRell Anderson (12), DragoniteSpam (26 de playlist + matrices y structs sueltos), canal oficial GameMaker (15 min, LTS 2026, generación procedural, UI compleja) y PixelatedPope cámaras (4). El recuento lo deriva el disco, no una cifra a mano.",
       "usar_cuando": [
         "aprender haciendo, paso a paso",
         "seguir un proyecto acumulativo",
@@ -443,7 +443,7 @@
     },
     {
       "titulo": "Recetas por género",
-      "proposito": "46 recetas: 15 géneros destripados sistema por sistema, el plano de un juego completo (00) y 30 transversales — game feel, señales, web, menús, ritmo, servicios de plataforma, localización, Box2D, IA de movimiento y de decisión, iluminación (básica y avanzada), opciones y rebinding, música adaptativa, accesibilidad, móvil, 3D, combate cuerpo a cuerpo y a distancia, daño y efectos de estado, enemigos y director, por turnos y táctico, habilidades, traversal, pathfinding avanzado, VFX, tutorial, transiciones y pausa, audio reactivo, modding, bullet heaven/autobattler/deckbuilder y géneros sin receta propia.",
+      "proposito": "63 recetas: los géneros de la tabla (incluidos los reabiertos de la auditoría 2026-12 — MMORPG, RTS dedicado y grand strategy, MOBA y battle royale, extraction shooter e immersive sim), el plano de un juego completo (00) y los transversales — game feel, señales, web, menús, ritmo, servicios de plataforma, combate, pathfinding, VFX, audio reactivo, modding, eje Z falso, selección de nivel, metajuego y live-ops.",
       "usar_cuando": [
         "me piden hacer un juego de X género",
         "qué sistemas necesito y en qué orden",
@@ -773,7 +773,7 @@
     },
     {
       "titulo": "Scripts GML propios listos para copiar",
-      "proposito": "9 scripts .gml reutilizables verificados: matemáticas, cámara, máquina de estados, tweens, guardado, pooling, A*, buffer de input, debug.",
+      "proposito": "13 scripts .gml reutilizables verificados contra el runtime; el recuento lo deriva el disco, no una cifra a mano. Matemáticas, cámara, máquina de estados, tweens, guardado, pooling, A*, buffer de input, debug y los añadidos posteriores.",
       "usar_cuando": [
         "necesito un sistema base ya escrito y verificado"
       ],
@@ -1174,8 +1174,8 @@
       "n_documentos": 13
     },
     {
-      "titulo": "314 repositorios con código GML real",
-      "proposito": "53569 archivos .gml de librerías, extensiones oficiales, juegos completos y plantillas. Organizado en 28 temas y catalogado en español.",
+      "titulo": "632 repositorios con código GML real",
+      "proposito": "Repositorios catalogados en español con su código GML real; el recuento lo deriva el _CATALOGO, no una cifra a mano. Organizado en 28 temas.",
       "usar_cuando": [
         "cómo resuelve esto la gente de verdad",
         "existe ya una librería para X",

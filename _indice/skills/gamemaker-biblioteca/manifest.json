@@ -3,21 +3,21 @@
   "name": "gamemaker-biblioteca",
   "version": "r52 · 2026-12-06",
   "files": {
-    "AGENTS.md": "60d2c9599edbd03b29158cae03d43aea496c2f0003ae007fdaba6bc1f6301c7d",
-    "SKILL.md": "ad571b0c9dae8ef71b955f4db810f530d14ec41529e311baf3efe9745af5e162",
+    "AGENTS.md": "70308aa1edbf7fe31927b46ebfacea9559a925421a8efb8cbcb93590bee716c1",
+    "SKILL.md": "4503e9cc07f5dda20cb3b35a51e3ae07e2362e81a17a547821ac0373b1e70617",
     "references/asesor-y-activacion.md": "648403cc6ffc83483dc9e894b7e63ebb088fa1edad27a2fa923150bc4f13f76f",
     "references/assets-y-texto.md": "59cebf75ada46ec19dcf92a231a4e5828fcee05ac6fe3d82320e728868802572",
-    "references/consulta-api.md": "c43b4868f23a34f2bcaa587a387adfdbdcad4c5e9275343e695eb36898dc0918",
+    "references/consulta-api.md": "f529a3c772be74bfe52961a5b8f29efa91c2138359955b9a790e7027c98385db",
     "references/contexto-y-recursos.md": "b8f908d990aaace4cd345bea4195f7087987c7208e20f30d314cd1fe5ddd3b00",
     "references/contratos-y-aprendizaje.md": "f1f2774f815475ebf49a26fbfa8710cee576bedb15343e10c8fb4cc5d2977b6a",
     "references/desarrollo-y-evidencia.md": "8d275d3e0ebd717120d1494f2a1cfd8c08a3b3620b112279f982247fdfa31351",
     "references/entorno-y-fuentes.md": "5285337a56156cd49bf908bb08f23afcd4e7210a52e459ae0522c0f59ea051a8",
-    "references/indice-documentos.md": "3cfe3866cbeba6e418ba21acec887b8d02f96b00aaa8a36124a8e73d018aa055",
-    "references/mapa-disciplinas.md": "301733fb4948436a19dbe4072ea84bc461d6048cf96219b34572523aff1cf643",
-    "references/operar-gamemaker.md": "1f3544e2268d35ddf077ff135149fe75ec95a5477267ec2f0e21684f4efea6a8",
-    "references/qa-y-entrega.md": "281baa6bc4cc697f3a1069ba1f791671ecf14c7653e59c79b6b1343f7c12dfa4",
+    "references/indice-documentos.md": "9589f3822f783eb9a0afdb23d5609f135238eb15e833ad63a32e567b3cb20257",
+    "references/mapa-disciplinas.md": "477317cee734ed5cfac00e699d3624b1a47a768ac74572da2623ab8eea747abc",
+    "references/operar-gamemaker.md": "0e3046b22d1904f8607a7a6e719fd197d0681440511c710ce1e4662cbac629d0",
+    "references/qa-y-entrega.md": "ed3f37ac640a4f3b45649bd3b07afd7aaca34ea225bb1bde6bc870a46be44307",
     "references/research-first.md": "622959b13966ccbc73790000ac0a9376a9e9e6dd1f4b9646be7a3f40d5261f27",
     "references/rutas-de-consulta.md": "40c077dee1d3bd95689384a96b375bdb044fc972fe5616d7f360e378a84ce2ca",
-    "references/sourcing-y-vigencia.md": "fa34828d77a444e3e714329d5be1f0e035efc8d882a21be29483eee889109224"
+    "references/sourcing-y-vigencia.md": "bd058683adb118347a34191512ce9b83a16bbae38b1336263b44d68e855f9ee4"
   }
 }

@@ -182,7 +182,7 @@ actualizar este mapa.
 2. `07 - Ecosistema/13 - GM CLI - la línea de comandos.md` — `gm-cli` a fondo y sus trampas en macOS
 3. `07 - Ecosistema/14 - IA y GameMaker.md` — MCP, agentes, lo que existe
 4. `07 - Ecosistema/10 - Comunidades y dónde preguntar.md`
-5. `11 - Código descargado/_CATALOGO.md` — 148 repositorios descritos en español
+5. `11 - Código descargado/_CATALOGO.md` — 632 repositorios descritos en español
 
 ## Qué cambió en 2026 y migrar código antiguo
 

@@ -15,8 +15,9 @@
 
 <!-- SKILL-VERSION: r52 · 2026-12-06 -->
 `r52 · 2026-12-06`. Biblioteca local en español; referencia histórica LTS 2026.0
-(IDE 2026.0.0.16 · GMS2 2026.0.0.23). **Manda la versión real del proyecto.** La beta 2026.100
-(R12 · IDE 1199 / RT 1133) y GMRT 0.22 están documentados en `02 · 11`; el refresco de vigencia
+(IDE 2026.0.0.16 · GMS2 2026.0.0.23). **Manda la versión real del proyecto.** El LTS estable
+actual es **2026.1.1 (IDE 34 / RT 30, 25/11/2026)**, documentado en `02 · 11`; la beta 2026.100
+(R12 · IDE 1199 / RT 1133) y GMRT 0.22 también están en `02 · 11`; el refresco de vigencia
 y el sourcing externo son `$BIB/_indice/skills/gamemaker-biblioteca/references/sourcing-y-vigencia.md`.
 
 ## Antes de actuar
