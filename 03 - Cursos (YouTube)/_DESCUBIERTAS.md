@@ -400,6 +400,16 @@ encontrado. Queda pendiente, por orden de prioridad:
 
 | Prioridad | Serie | Motivo |
 |---|---|---|
+| Baja | [Getting into the new UI panels in GameMaker](https://www.youtube.com/watch?v=6NNAdhJSbRw) (DragoniteSpam, 1:14, 01-12-2025) | Teaser de 1 minuto: el valor práctico de Flexpanels ya está en 02·04 y 03·48 |
+| Baja | [We've a new tool called GM CLI](https://www.youtube.com/watch?v=faGiIt_TK4M) (canal oficial GameMaker, 0:21, 12-05-2026) | Anuncio de 21 s; el flujo gm-cli completo está en 12·09 |
+| Baja | [GameMaker CLI – Speed Up Your Development Workflow](https://www.youtube.com/watch?v=O-Oe-LxwC4M) (canal oficial, 6:36, 01-05-2026) | 6:36 de recorrido; complementa 12·09 sin justificar capítulo propio |
+| Baja | [We made a 3D FPS in GameMaker!](https://www.youtube.com/watch?v=tSH9tO7MYi0) (canal oficial, 0:17, 09-05-2026) | Teaser de 17 s; el 3D práctico vive en 04·29 y 03·49 |
+| Baja | [GameMaker New Runtime (GMRT) is now on open beta!](https://www.youtube.com/watch?v=1FRh0Pv8QO0) (DragoniteSpam, 0:59, 25-07-2024) | Anuncio de 59 s de la beta GMRT; el hands-on vive en 02·03 y 03·49 |
+
+> Evaluación de dic-2026: los cinco candidatos son piezas cortas (teasers o anuncios); se
+> catalogan aquí con metadatos verificados por oembed/página del vídeo y **no** se documentan como
+> capítulos porque su sustantivo ya está en la biblioteca. El stream largo de GMRT sí se documentó:
+> [capítulo 49](./49%20-%20DragoniteSpam%20-%20GMRT%203D%20y%20experimentos%20en%20la%20beta%200.20.md).
 | **Alta** | [Pausing Your Game in 2026](https://www.youtube.com/watch?v=8OeSMgBSau4) (2 partes) | Complemento natural de la serie documentada; mismo autor, misma calidad |
 | **Alta** | [A Normal GameMaker Tutorial About Shaders](https://www.youtube.com/watch?v=nUfgz5gk8po) + serie de shaders de DragoniteSpam | Los shaders son el hueco temático más grande de la recopilación |
 | **Media** | [Connect Rooms with Doors](https://www.youtube.com/watch?v=rhiAvHkVdrg) (2 de 3 partes) | Mismo autor; la tercera parte es de pago |
