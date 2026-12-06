@@ -159,6 +159,24 @@ y los bloques anteriores solo lo cubren a nivel básico.
 
 ---
 
+## Bloque 5 · Estructuras de datos — DragoniteSpam (vídeos sueltos)
+
+**Canal:** [DragoniteSpam](https://www.youtube.com/@DragoniteSpam) (Michael)
+
+Vídeos sueltos del canal **fuera** de la playlist *Getting Started*, que cubren los sistemas
+de datos que los bloques anteriores usan sin nombrar.
+
+| # | Capítulo (archivo) | Canal | Duración | Fecha | Enlace |
+|---|---|---|---|---|---|
+| **45** | [Introducción a las matrices (arrays)](./45%20-%20DragoniteSpam%20-%20Introducci%C3%B3n%20a%20las%20Matrices.md) | DragoniteSpam | 24:37 | 05-12-2026 | <https://www.youtube.com/watch?v=proSkMQyEys> |
+
+**Total del bloque:** ~25 min de vídeo.
+
+> El siguiente vídeo del canal en esta línea es *Structs in GameMaker*
+> (<https://youtu.be/FUSrE2GPMbs>); **aún no está documentado** en la biblioteca.
+
+---
+
 ## Resumen de enlaces
 
 | Bloque | Vídeos | Duración |
@@ -167,7 +185,8 @@ y los bloques anteriores solo lo cubren a nivel básico.
 | Getting Started (DragoniteSpam) | 26 | ~7 h 40 min |
 | Oficial y contexto | 2 | ~31 min |
 | Cámaras y resolución (PixelatedPope) | 4 | ~1 h 20 min |
-| **TOTAL** | **44** | **~15 h 39 min** |
+| Estructuras de datos (DragoniteSpam, sueltos) | 1 | ~25 min |
+| **TOTAL** | **45** | **~16 h 4 min** |
 
 ---
 

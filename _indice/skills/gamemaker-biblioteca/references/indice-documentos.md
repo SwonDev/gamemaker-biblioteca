@@ -36,6 +36,12 @@ Todas las rutas son relativas a la raíz de la biblioteca, la que resuelve `$BIB
 - `Método visual.md` — **Cómo trabaja tu IA con la biblioteca**
   Explicación ilustrada de la aportación de la skill, el trabajo guiado por especificación y la selección de contexto.
   *Úsalo cuando:* comprender el método antes de consultar sus contratos completos.
+- `CLAUDE.privado.md` — **Regla privada local de privacidad**
+  Reglas personales de este checkout que AGENTS.md referencia por importación. Su contenido es privado: no forma parte de la documentación distribuible de la biblioteca.
+  *Úsalo cuando:* operar este checkout local con las reglas privadas del usuario.
+- `SEGURIDAD_REANUDACION.md` — **Seguridad antes de continuar**
+  Pendiente de la revisión de seguridad y reentrada del proyecto (dependencias, runtimes y credenciales) que AGENTS.md exige antes de continuar funcionalidades.
+  *Úsalo cuando:* retomar el proyecto o continuar funcionalidades.
 
 
 ## `01 - Fundamentos` — Fundamentos de GML
@@ -135,6 +141,7 @@ Qué cambió en LTS 2026 y qué rompe el código antiguo. Handles, GMRT, UI Laye
 - `03 - Cursos (YouTube)/42 - PixelatedPope - Cámaras y Resolución 2026 - Parte 2 - Intermedio.md` — 42 · Cámaras y resolución II — intermedio (la cámara por código)
 - `03 - Cursos (YouTube)/43 - PixelatedPope - Cámaras y Resolución 2026 - Parte 3 - Avanzado.md` — 43 · Cámaras y resolución III — avanzado (objetivos dinámicos, sacudida, zoom, pantalla completa)
 - `03 - Cursos (YouTube)/44 - PixelatedPope - Cámaras y Resolución 2026 - Parte 4 - Experto.md` — 44 · Cámaras y resolución IV — experto (la capa GUI, dibujar en una caja, filtrado bilineal y el mito del escalado perfecto)
+- `03 - Cursos (YouTube)/45 - DragoniteSpam - Introducción a las Matrices.md` — 45 · DragoniteSpam — Introducción a las matrices (arrays)
 - `03 - Cursos (YouTube)/_DESCUBIERTAS.md` — Descubiertas — más cursos, canales y series de GameMaker
 - `03 - Cursos (YouTube)/_ENLACES-ORIGINALES.md` — Índice maestro de enlaces originales
 - `03 - Cursos (YouTube)/_INDICE-CURSOS.md` — Índice de cursos de GameMaker (YouTube)

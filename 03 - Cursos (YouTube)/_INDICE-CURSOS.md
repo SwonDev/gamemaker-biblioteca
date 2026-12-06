@@ -1,12 +1,12 @@
 # Índice de cursos de GameMaker (YouTube)
 
-> Documentación de estudio generada a partir de **44 vídeos** de YouTube transcritos,
+> Documentación de estudio generada a partir de **45 vídeos** de YouTube transcritos,
 > traducidos y reescritos al español como capítulos de curso.
 >
 > **Fecha de generación:** 31 de agosto de 2026 · **Versión de referencia:** GameMaker LTS 2026
 > (IDE 2026.0.0.16 · Runtime 2026.0.0.23)
 >
-> **Extensión total:** ~16.700 líneas · ~92.300 palabras · 44 archivos markdown en UTF-8.
+> **Extensión total:** ~17.400 líneas · ~96.400 palabras · 45 archivos markdown en UTF-8.
 
 ---
 
@@ -46,6 +46,13 @@ Capítulos **41 al 44**. Es la serie *Cameras & Resolution 2026* de PixelatedPop
 escalera de nivel explicada cuatro veces, de principiante a experto. Léela **después** de
 haber tocado los capítulos **07** y **20**, cuando ya sepas qué es una cámara y quieras
 entender por qué se ve borrosa, cómo se hace zoom y qué pasa en pantalla completa.
+
+### Camino E — Guardar varios valores: matrices
+
+Capítulo **45**. La introducción a las matrices de DragoniteSpam: inventario como excusa,
+recorrido, `array_length()`, `array_push()`, `array_pop()`, `array_shift()` y `array_delete()`.
+Léelo cuando necesites guardar **más de un valor** (posiciones, nombres, items) y notes que
+estás repitiendo variables con un número detrás.
 
 ### Recomendación de orden de lectura
 
@@ -91,7 +98,7 @@ Cubre el recorrido entero: del espacio de trabajo a la publicación en itch.io.
 | **11** | [Animaciones y tile sets](./11%20-%20Curso%202026%20-%20Sky%20LaRell%20Anderson%20-%20Parte%2011%20-%20Animaciones%20y%20Tile%20Sets.md) | 23:44 | Intermedio | 2.366 |
 | **12** | [Exportar y publicar](./12%20-%20Curso%202026%20-%20Sky%20LaRell%20Anderson%20-%20Parte%2012%20-%20Exportar%20y%20Publicar.md) | 11:21 | Principiante | 1.689 |
 
-**Total del bloque:** ~6 h 8 min de vídeo · 29.179 palabras.
+**Total del bloque:** ~6 h 8 min de vídeo · 29.174 palabras.
 
 ### Lo que construyes
 
@@ -166,7 +173,7 @@ de cada cosa.
 |---|---|---|---|---|
 | **38** | [Fechas y horas](./38%20-%20DragoniteSpam%20-%20Getting%20Started%20-%20Fechas%20y%20Horas.md) | 30:27 | Principiante | 2.136 |
 
-**Total del bloque:** ~7 h 40 min de vídeo · 43.317 palabras.
+**Total del bloque:** ~7 h 40 min de vídeo · 44.522 palabras.
 
 ---
 
@@ -195,7 +202,7 @@ capítulos **07** y **20**, que solo cubren cámaras a nivel principiante.
 | **43** | [Cámaras y resolución III — avanzado](./43%20-%20PixelatedPope%20-%20C%C3%A1maras%20y%20Resoluci%C3%B3n%202026%20-%20Parte%203%20-%20Avanzado.md) | 23:37 | Avanzado | 4.728 |
 | **44** | [Cámaras y resolución IV — experto](./44%20-%20PixelatedPope%20-%20C%C3%A1maras%20y%20Resoluci%C3%B3n%202026%20-%20Parte%204%20-%20Experto.md) | 20:22 | Experto | 4.641 |
 
-**Total del bloque:** ~1 h 20 min de vídeo · 16.526 palabras.
+**Total del bloque:** ~1 h 20 min de vídeo · 16.659 palabras.
 
 ### Qué aprenderás
 
@@ -208,6 +215,24 @@ capítulos **07** y **20**, que solo cubren cámaras a nivel principiante.
 
 > Los vídeos están **publicados gratis y completos** en YouTube. El autor vende además el
 > proyecto descargable en <https://pixelatedpope.itch.io/cameras2026>.
+
+---
+
+## Bloque 5 · Estructuras de datos — DragoniteSpam (vídeos sueltos)
+
+**Canal:** [DragoniteSpam](https://www.youtube.com/@DragoniteSpam) (Michael)
+
+Vídeos sueltos del canal **fuera de la playlist** *Getting Started*, que cubren los sistemas
+de datos que los capítulos anteriores solo usan sin nombrar.
+
+| # | Capítulo | Duración | Nivel | Palabras |
+|---|---|---|---|---|
+| **45** | [Introducción a las matrices (arrays)](./45%20-%20DragoniteSpam%20-%20Introducci%C3%B3n%20a%20las%20Matrices.md) | 24:37 | Principiante | 2.506 |
+
+**Total del bloque:** ~25 min de vídeo · 2.506 palabras.
+
+> El siguiente vídeo del canal en esta línea es *Structs in GameMaker*
+> (<https://youtu.be/FUSrE2GPMbs>); **aún no está documentado** en la biblioteca.
 
 ---
 
@@ -335,6 +360,8 @@ capítulos **07** y **20**, que solo cubren cámaras a nivel principiante.
 | La capa GUI de verdad (qué es y qué no) | 35, **44** |
 | Dibujar el juego en una caja | **44** |
 | Filtrado bilineal para pixel art | 36, **44** |
+| Guardar varios valores en una sola variable (matrices) | **45** |
+| Añadir, borrar u ordenar elementos de una lista (`array_*`) | **45** |
 
 ---
 
@@ -411,8 +438,9 @@ obsoletas por el propio autor.
 
 | Bloque | Vídeos | Duración | Palabras |
 |---|---|---|---|
-| Curso principal (Sky LaRell Anderson) | 12 | ~6 h 8 min | 29.179 |
-| Getting Started (DragoniteSpam) | 26 | ~7 h 40 min | 43.317 |
+| Curso principal (Sky LaRell Anderson) | 12 | ~6 h 8 min | 29.174 |
+| Getting Started (DragoniteSpam) | 26 | ~7 h 40 min | 44.522 |
 | Oficial y contexto | 2 | ~31 min | 3.584 |
-| Cámaras y resolución (PixelatedPope) | 4 | ~1 h 20 min | 16.526 |
-| **TOTAL** | **44** | **~15 h 39 min** | **~92.600** |
+| Cámaras y resolución (PixelatedPope) | 4 | ~1 h 20 min | 16.659 |
+| Estructuras de datos (DragoniteSpam, sueltos) | 1 | ~25 min | 2.506 |
+| **TOTAL** | **45** | **~16 h 4 min** | **~96.400** |

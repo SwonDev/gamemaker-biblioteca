@@ -64,7 +64,7 @@
   },
   "ficheros_indice": {
     "_indice/simbolos.json": "3486 símbolos de GML cruzados con manual, documentación y código real",
-    "_indice/documentos.json": "los 269 documentos con su título",
+    "_indice/documentos.json": "los 272 documentos con su título",
     "08 - Referencia GML completa/_API del runtime/gml-api.json": "la API completa del runtime, machine-readable",
     "11 - Código descargado/_RUTAS.json": "nombre de repositorio → ruta"
   },
@@ -407,6 +407,10 @@
           "titulo": "44 · Cámaras y resolución IV — experto (la capa GUI, dibujar en una caja, filtrado bilineal y el mito del escalado perfecto)"
         },
         {
+          "ruta": "03 - Cursos (YouTube)/45 - DragoniteSpam - Introducción a las Matrices.md",
+          "titulo": "45 · DragoniteSpam — Introducción a las matrices (arrays)"
+        },
+        {
           "ruta": "03 - Cursos (YouTube)/_DESCUBIERTAS.md",
           "titulo": "Descubiertas — más cursos, canales y series de GameMaker"
         },
@@ -419,7 +423,7 @@
           "titulo": "Índice de cursos de GameMaker (YouTube)"
         }
       ],
-      "n_documentos": 47
+      "n_documentos": 48
     },
     {
       "titulo": "Recetas por género",
@@ -1543,9 +1547,31 @@
       "no_usar_para": [
         "verificar una firma de GML o acreditar un juego sin ejecutarlo"
       ]
+    },
+    "CLAUDE.privado.md": {
+      "titulo": "Regla privada local de privacidad",
+      "proposito": "Reglas personales de este checkout que AGENTS.md referencia por importación. Su contenido es privado: no forma parte de la documentación distribuible de la biblioteca.",
+      "usar_cuando": [
+        "operar este checkout local con las reglas privadas del usuario"
+      ],
+      "no_usar_para": [
+        "publicar",
+        "distribuir",
+        "documentar la biblioteca pública"
+      ]
+    },
+    "SEGURIDAD_REANUDACION.md": {
+      "titulo": "Seguridad antes de continuar",
+      "proposito": "Pendiente de la revisión de seguridad y reentrada del proyecto (dependencias, runtimes y credenciales) que AGENTS.md exige antes de continuar funcionalidades.",
+      "usar_cuando": [
+        "retomar el proyecto o continuar funcionalidades"
+      ],
+      "no_usar_para": [
+        "sustituir una auditoría de seguridad completa"
+      ]
     }
   },
-  "total_documentos": 269,
+  "total_documentos": 272,
   "mantenimiento": {
     "comando": "python3 _indice/actualizar.py",
     "que_se_deduce_del_disco": [
