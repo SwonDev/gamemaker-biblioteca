@@ -1,6 +1,8 @@
 # GMRT — El nuevo runtime de GameMaker (codename Cronus)
 
 > Estado consultado el **11-10-2026**: **Beta pública**, GMRT **0.22.0**.
+> Los detalles de 0.22.0 (física 3D sobre JoltPhysics, shadowmapping, incompatibilidades con
+> GMS2) y el estado de la beta 2026.100 están en el [documento 11](./11%20-%20Beta%202026.100%20R6-R12%20y%20GMRT%200.22.md).
 > Se instala desde el **Package Manager** y se actualiza por ahí también, no con la IDE.
 
 ---
