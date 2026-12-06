@@ -1,12 +1,12 @@
 # Índice de cursos de GameMaker (YouTube)
 
-> Documentación de estudio generada a partir de **45 vídeos** de YouTube transcritos,
+> Documentación de estudio generada a partir de **48 vídeos** de YouTube transcritos,
 > traducidos y reescritos al español como capítulos de curso.
 >
 > **Fecha de generación:** 31 de agosto de 2026 · **Versión de referencia:** GameMaker LTS 2026
 > (IDE 2026.0.0.16 · Runtime 2026.0.0.23)
 >
-> **Extensión total:** ~17.400 líneas · ~96.400 palabras · 45 archivos markdown en UTF-8.
+> **Extensión total:** ~19.000 líneas · ~108.000 palabras · 48 archivos markdown en UTF-8.
 
 ---
 
@@ -183,6 +183,8 @@ de cada cosa.
 |---|---|---|---|---|---|
 | **39** | [Tu primer plataformas en 15 minutos](./39%20-%20GameMaker%20Oficial%20-%20Tu%20Primer%20Plataformas%20en%2015%20Minutos.md) | Canal oficial GameMaker (Gelex) | 14:38 | Absoluto | 1.933 |
 | **40** | [GameMaker LTS 2026: novedades e instalación](./40%20-%20GameMaker%20LTS%202026%20-%20Novedades%20e%20Instalaci%C3%B3n.md) | DragoniteSpam | 16:33 | Todos | 1.651 |
+| **47** | [Generación procedural de niveles](./47%20-%20GameMaker%20Oficial%20-%20Generaci%C3%B3n%20procedural%20de%20niveles.md) | Canal oficial GameMaker (PixelatedPope + Gleb Tsereteli) | 30:23 | Intermedio | 5.540 |
+| **48** | [UI compleja y Flexpanels (guía de estudio)](./48%20-%20GameMaker%20Oficial%20-%20UI%20compleja%20y%20Flexpanels.md) | Canal oficial GameMaker (Gurpreet S. Matharoo) | 1:57:35 | Intermedio | 2.909 |
 
 ---
 
@@ -228,11 +230,12 @@ de datos que los capítulos anteriores solo usan sin nombrar.
 | # | Capítulo | Duración | Nivel | Palabras |
 |---|---|---|---|---|
 | **45** | [Introducción a las matrices (arrays)](./45%20-%20DragoniteSpam%20-%20Introducci%C3%B3n%20a%20las%20Matrices.md) | 24:37 | Principiante | 2.506 |
+| **46** | [Structs en GameMaker](./46%20-%20DragoniteSpam%20-%20Structs%20en%20GameMaker.md) | 26:37 | Principiante | 3.174 |
 
-**Total del bloque:** ~25 min de vídeo · 2.506 palabras.
+**Total del bloque:** ~52 min de vídeo · 5.680 palabras.
 
-> El siguiente vídeo del canal en esta línea es *Structs in GameMaker*
-> (<https://youtu.be/FUSrE2GPMbs>); **aún no está documentado** en la biblioteca.
+> *Structs in GameMaker* (<https://youtu.be/FUSrE2GPMbs>) **está documentado** en el capítulo 46;
+> este bloque sigue siendo vídeos sueltos del canal, fuera de la playlist *Getting Started*.
 
 ---
 
@@ -440,7 +443,7 @@ obsoletas por el propio autor.
 |---|---|---|---|
 | Curso principal (Sky LaRell Anderson) | 12 | ~6 h 8 min | 29.174 |
 | Getting Started (DragoniteSpam) | 26 | ~7 h 40 min | 44.522 |
-| Oficial y contexto | 2 | ~31 min | 3.584 |
+| Oficial y contexto | 4 | ~2 h 59 min | 12.033 |
 | Cámaras y resolución (PixelatedPope) | 4 | ~1 h 20 min | 16.659 |
-| Estructuras de datos (DragoniteSpam, sueltos) | 1 | ~25 min | 2.506 |
-| **TOTAL** | **45** | **~16 h 4 min** | **~96.400** |
+| Estructuras de datos (DragoniteSpam, sueltos) | 2 | ~52 min | 5.680 |
+| **TOTAL** | **48** | **~18 h 59 min** | **~108.000** |

@@ -88,6 +88,7 @@ Qué cambió en LTS 2026 y qué rompe el código antiguo. Handles, GMRT, UI Laye
 - `02 - Novedades 2026/08 - Package Manager y Prefabs.md` — Package Manager y Prefabs (LTS 2026.0)
 - `02 - Novedades 2026/09 - Code Editor 2 y Feather.md` — Code Editor 2 y Feather (LTS 2026.0)
 - `02 - Novedades 2026/10 - Futuro - roadmap 2026-2028.md` — Futuro de GameMaker: roadmap 2026–2028
+- `02 - Novedades 2026/11 - Beta 2026.100 R6-R12 y GMRT 0.22.md` — 11 · Beta 2026.100 (R6–R12) y GMRT 0.22 — estado a diciembre de 2026
 - `02 - Novedades 2026/_INDICE-NOVEDADES.md` — Índice — Novedades de GameMaker 2026
 
 
@@ -142,6 +143,9 @@ Qué cambió en LTS 2026 y qué rompe el código antiguo. Handles, GMRT, UI Laye
 - `03 - Cursos (YouTube)/43 - PixelatedPope - Cámaras y Resolución 2026 - Parte 3 - Avanzado.md` — 43 · Cámaras y resolución III — avanzado (objetivos dinámicos, sacudida, zoom, pantalla completa)
 - `03 - Cursos (YouTube)/44 - PixelatedPope - Cámaras y Resolución 2026 - Parte 4 - Experto.md` — 44 · Cámaras y resolución IV — experto (la capa GUI, dibujar en una caja, filtrado bilineal y el mito del escalado perfecto)
 - `03 - Cursos (YouTube)/45 - DragoniteSpam - Introducción a las Matrices.md` — 45 · DragoniteSpam — Introducción a las matrices (arrays)
+- `03 - Cursos (YouTube)/46 - DragoniteSpam - Structs en GameMaker.md` — 46 · DragoniteSpam — Structs en GameMaker
+- `03 - Cursos (YouTube)/47 - GameMaker Oficial - Generación procedural de niveles.md` — 47 · GameMaker oficial — Generación procedural de niveles
+- `03 - Cursos (YouTube)/48 - GameMaker Oficial - UI compleja y Flexpanels.md` — 48 · GameMaker oficial — «Making Complex UI in GameMaker» (guía de estudio)
 - `03 - Cursos (YouTube)/_DESCUBIERTAS.md` — Descubiertas — más cursos, canales y series de GameMaker
 - `03 - Cursos (YouTube)/_ENLACES-ORIGINALES.md` — Índice maestro de enlaces originales
 - `03 - Cursos (YouTube)/_INDICE-CURSOS.md` — Índice de cursos de GameMaker (YouTube)
@@ -213,6 +217,10 @@ Qué cambió en LTS 2026 y qué rompe el código antiguo. Handles, GMRT, UI Laye
 - `04 - Recetas por género/57 - Selección de nivel y capítulo.md` — 57 · Selección de nivel y capítulo
 - `04 - Recetas por género/58 - El nivel como mapa de texto - construir sin abrir el editor de salas.md` — 58 · El nivel como mapa de texto — construir sin abrir el editor de salas
 - `04 - Recetas por género/59 - Puertas, llaves y placas de presión - el puzle de sala.md` — 59 · Puertas, llaves y placas de presión — el puzle de sala
+- `04 - Recetas por género/60 - MMORPG.md` — 60 · MMORPG — mundo persistente, zonas y servidor autoritativo
+- `04 - Recetas por género/61 - RTS dedicado y grand strategy.md` — 61 · RTS dedicado y grand strategy
+- `04 - Recetas por género/62 - MOBA y battle royale.md` — 62 · MOBA y battle royale
+- `04 - Recetas por género/63 - Extraction shooter e immersive sim.md` — 63 · Extraction shooter e immersive sim
 - `04 - Recetas por género/_INDICE-RECETAS.md` — Recetas por género — GameMaker LTS 2026.0 (IDE 16 / Runtime 23)
 
 
