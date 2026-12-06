@@ -205,7 +205,10 @@ Han decidido **no** construir un sistema propio y en su lugar centrarse en **var
 | **Steamworks** | Soporte oficial continuo — https://github.com/YoYoGames/GMEXT-Steamworks |
 | **Photon** | *Coming soon* |
 
-> ⚠️ Novedad importante: en la **Beta 2026.100 Release 2** se ha **eliminado la funcionalidad de rollback** de GmlSpec. Si tu juego depende de **rollback multiplayer**, **quédate en 2026.0** hasta tener un sistema alternativo.
+> ⚠️ Novedad importante: la funcionalidad de **rollback** se eliminó en la **Beta 2026.100
+> Release 2** y su eliminación definitiva se confirma en **LTS 2026.1.0 (#15608)**. Si tu juego
+> depende de **rollback multiplayer**, **quédate en 2026.0** hasta tener un sistema alternativo
+> (extensiones adecuadas ya existen en el Marketplace y en los repos de YoYo).
 
 ---
 

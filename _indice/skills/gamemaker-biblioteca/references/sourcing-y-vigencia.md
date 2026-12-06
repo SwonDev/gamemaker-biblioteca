@@ -17,6 +17,7 @@ construir); esta cubre el **mantenimiento periódico y el sourcing externo**.
 | Fuente | URL | Qué da |
 |---|---|---|
 | Release notes 2026.100 (beta) | <https://releases.gamemaker.io/release-notes/2026/100.html> | Releases R1..R12 con IDE/RT y fecha por release |
+| Release notes LTS 2026.1 | <https://releases.gamemaker.io/release-notes/2026/1.html> | LTS estable 2026.1.0/2026.1.1 con IDE/RT, fecha y features del estable |
 | Release notes GMRT | <https://releases.gamemaker.io/release-notes/2026/GMRT_MS_22.html> | Cambios y **incompatibilidades** del runtime 3D |
 | Blog oficial | <https://gamemaker.io/en/blog> | Anuncios de ciclo (p. ej. el calendario JS/TS/C# de spring 2026) |
 | Milestones de bugs | <https://github.com/YoYoGames/GameMaker-Bugs> | Lista cerrada por release (enlace «Changes» de cada release) |
