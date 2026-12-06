@@ -1,7 +1,7 @@
 # Índice — Novedades de GameMaker 2026
 
 > Documentación de referencia personal sobre **GameMaker LTS 2026.0**, el **runtime GMRT** y el roadmap 2026–2028.
-> Generado en **agosto de 2026**. Todo en español, archivos en UTF-8.
+> Generado en **agosto de 2026**; snapshot de versiones actualizado el **06-12-2026** (documento 11). Todo en español, archivos en UTF-8.
 
 ---
 
@@ -10,9 +10,9 @@
 | Concepto | Versión | Fecha |
 |---|---|---|
 | **LTS estable** | 2026.0.0 Minor Update 1 — IDE **2026.0.0.16**, runtime **GMS2 RT 23** | 27/05/2026 |
-| **Beta más reciente** | 2026.100.0 **Release 5** — IDE **1139**, GMS2 RT **1090** | 27/08/2026 |
-| **GMRT más reciente** | **0.21.0** | julio 2026 |
-| **GMRT anterior** | 0.20.0 | junio 2026 |
+| **Beta más reciente** | 2026.100.0 **Release 12** — IDE **1199**, GMS2 RT **1133** | 05/11/2026 |
+| **GMRT más reciente** | **0.22.0** | fecha exacta no verificada |
+| **GMRT anterior** | 0.21.0 | julio 2026 |
 
 ---
 
@@ -30,6 +30,7 @@
 | 08 | [Package Manager y Prefabs](./08%20-%20Package%20Manager%20y%20Prefabs.md) | Cómo funciona el Package Manager, sources, notificaciones, qué son los Prefabs y las Collections, sintaxis `::paquete-version::asset`, Customise vs Duplicate, cómo instalar GMRT | Alto |
 | 09 | [Code Editor 2 y Feather](./09%20-%20Code%20Editor%202%20y%20Feather.md) | CE2 (eventos unificados, split views, cómo activarlo), Feather activado por defecto, renombrado de tipos, directivas con `in`, struct shorthand, colores CSS, literales binarios y guiones bajos | Medio |
 | 10 | [Futuro: roadmap 2026–2028](./10%20-%20Futuro%20-%20roadmap%202026-2028.md) | Calendario LTS, plugins de IDE, GMRT fuera de Beta, JavaScript (Q2) / TypeScript (Q3) / C# (Q4), mejoras 3D, Extension Generator, extensiones nuevas, GM CLI, rediseño del Room Editor | ⭐ Estratégico |
+| 11 | [Beta 2026.100 (R6–R12) y GMRT 0.22](./11%20-%20Beta%202026.100%20R6-R12%20y%20GMRT%200.22.md) | Estado de la beta a diciembre de 2026: tabla exacta de releases R6–R12, cambios por tema (instalación, workspaces, Room Editor, prefabs, consolas, Switch 2), GMRT 0.22 (física 3D Jolt, shadowmapping, incompatibilidades) y hueco JS/TS/C# | 🔴 **Actualiza el snapshot** |
 
 ---
 
